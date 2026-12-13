@@ -23,7 +23,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-          cache: maven
+      
 
       # 3. Check Java and Maven
       - name: Check Java and Maven
