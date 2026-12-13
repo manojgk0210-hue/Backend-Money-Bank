@@ -34,6 +34,7 @@ jobs:
    # 4. Run Unit Tests
       - name: checking Check out
         run: pwd
+        run: ls
 
       
       # # 4. Run Unit Tests
