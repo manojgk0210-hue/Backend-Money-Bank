@@ -13,9 +13,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # # 1. Checkout source code
-      # - name: Checkout Code
-      #   uses: actions/checkout@v4
+      # 1. Checkout source code
+      - name: Checkout Code
+        uses: actions/checkout@v4
 
       # 2. Setup Java 17
       - name: Setup Java 17
@@ -23,8 +23,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-          cache: maven
-          cache-dependency-path: pom.xml
       
 
       # 3. Check Java and Maven
@@ -33,7 +31,11 @@ jobs:
           java -version
           mvn -version
     
+   # 4. Run Unit Tests
+      - name: checking Check out
+        run: pwd
 
+      
       # # 4. Run Unit Tests
       # - name: Maven Test
       #   run: mvn clean test
