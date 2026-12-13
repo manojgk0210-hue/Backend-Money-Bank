@@ -38,13 +38,13 @@ jobs:
           ls
 
       
-      # # 4. Run Unit Tests
-      # - name: Maven Test
-      #   run: mvn clean test
+      # 4. Run Unit Tests
+      - name: Maven Test
+        run: mvn clean test
 
-      # # 5. Build JAR
-      # - name: Maven Package
-      #   run: mvn package -DskipTests
+      # 5. Build JAR
+      - name: Maven Package
+        run: mvn package -DskipTests
 
       # # 6. Login to Docker Hub
       # - name: Docker Hub Login
