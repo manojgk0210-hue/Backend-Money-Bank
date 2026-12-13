@@ -31,11 +31,7 @@ jobs:
           java -version
           mvn -version
     
-   # 4. Run Unit Tests
-      - name: checking Check out
-        run: |
-          pwd
-          ls
+   # 4. Run Unit Test
 
       
       # 4. Run Unit Tests
@@ -45,6 +41,13 @@ jobs:
       # 5. Build JAR
       - name: Maven Package
         run: mvn package -DskipTests
+        
+      - name: checking Check out
+        run: |
+          pwd
+          ls
+          echo "--------------------"
+          ls target
 
       # # 6. Login to Docker Hub
       # - name: Docker Hub Login
