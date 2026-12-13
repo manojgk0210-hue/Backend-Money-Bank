@@ -47,7 +47,6 @@ jobs:
           pwd
           ls
           echo "--------------------"
-          ls target
           echo ${{github.run_number}}
 
       # 6. Login to Docker Hub
